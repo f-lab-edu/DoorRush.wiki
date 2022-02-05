@@ -1,1 +1,1 @@
-Welcome to the foodie wiki!
+Welcome to the DoorRush wiki!
